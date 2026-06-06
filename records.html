@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marksheet Records</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#ffffff;
+        padding:10px;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:20px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+    }
+
+    th, td{
+        padding:12px;
+        border:1px solid #ddd;
+        text-align:center;
+    }
+
+    th{
+        background:#007bff;
+        color:white;
+    }
+
+    tr:nth-child(even){
+        background:#f8f9fa;
+    }
+
+    .view-btn{
+        color:#007bff;
+        font-size:20px;
+        text-decoration:none;
+    }
+
+    .view-btn:hover{
+        color:#0056b3;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Submitted Marksheets</h2>
+
+    <table id="recordsTable">
+        <thead>
+            <tr>
+                <th>S.No.</th>
+                <th>Name</th>
+                <th>Registration Number</th>
+                <th>Marksheet</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td></td>
+                <td>Midul Paul</td>
+                <td>20230010414</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBa5leLWggBFct90-KhqG8iwGLTyjU0m1_2Vx0n4tHTlpacpSs423gjX6p8piSSDrwsLaSI_9Jk75bXNF0uQrUwYxZSrPFpNanV3kp-9-NmuYKzPzPxvRhtbnOGKrOafDpWpnCyqBt6eelDGUSa2kZmBPNDr5L0_2d5JbZKCiEXr6mIu6UMDGEZAePi0c/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Pragna Bhattacharjee</td>
+                <td>20230006665</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-3MWbnJd9VJG_tb2Yzw8_XW0Oz_42b_EjQgupqmq1CIjttPk4CnIKs465jVK9iGU0Ab_dUNmJ5bnHUIuKT3RxlPfyZoR9oFE4BmZjLW1-_T7TRacSiF2AA2fV6NXLKjrI4XXVP3XZNgzt2Ibp9eAbFkOf59EWPVtjd6tNLJwvLlnQV6dzH9jnYQWClo0/s1600/marksheet.jpeg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Anuj Kumar Das</td>
+                <td>20230020201</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_jBD7tfDaZ8pXcJMMqeMkgOq5UP36wOOmWMrYSDTvF_h6sxkDTJNk3Se6_jV0E-1Qj_G9ggsfAScCxrAwTxIioclfUG36e2-2E5-b6lB43k9QCwTb3UYySylaxWWgpdJR1hQZjCBp-JD8cNOAwRXal_a55qK8_iVq2toFZEIJ5hs0X5OnKEzXT7551yA/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Madhumita Dey</td>
+                <td>20230011339</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq3BlkcQZ68yFdtWE7t_8sxlWzM7SrXkPFgXg8n7-ztue3r0YLmHBR5znrwTpQZhsjSyHHg87myQ-GBQymxyM4VnfSndGKOOd52-PVv90DSoXy2ESBblTwa0-jnRpecpEbVEec2qUC01SlqPaB89QXVMS3ng7X-cVO466jIuDh0sCqCGipNVFEIol6cLw/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Rituparna Paul</td>
+                <td>20230002877</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXYKGKS5buUf3FXZ4IfkQNeeT6wCVb8TgG32AQ0_v3tmjbOp6DPc2zzbhaPgsLqYaDqRceuUgo12CIGKecX67xSvESsIZIspOoeEFmQ-79fupyMjfCnPvENNA6g-YiQcrpb2QshVvYu6b7StJHxxtifbMUaKwOnDTWVMyqGEeLSGZHQJEN12sQQ6K6HgA/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Th samarjit singha</td>
+                <td>20230017484</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_PNlksNkAqlu5DoL_7ESKj6X1NsXq0FwgM2HBpJPGebqP2vh0s3cNtU_PvyhcjT_loUaAGlIPZF52L1JVZVAxXWGnqMjEuNnkQhFqSPI2T1DZNdcmZKt_0mAjMc2KiosRNpkI-1q8XZbvBTRmqyjveBc-bpjrHOlkdgZTBc_qJ_fcykpEykEyZ0KBoy0/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Sourab Dey</td>
+                <td>20230020267</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYJ6OE8v_uRuIF_5tGubHMgf74_XWl1ymBBlaHjHLDsaRmnyK2BRgd_fpyfTq4yHbr-Sz9ncFJcINOYdoSwZ92Nq4xXL3r20irIzbcWvutzfeiGGIkHxNDeLD7WmdbtqG0mVQEIwE_2YLmv1q8v19ObrPOa8GzgZBse_wTycqKcdDVRyy-340m6rlAhmo/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Shruti Paul</td>
+                <td>20230016585</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwrxNnTPqdiz30y8HE6OZj1C87fGBEpDHTIT_NbQ3rVmGKeYshtAy3_HYfqxSqjw1RZCtqjCwSRHM9JAvwUs9J8ZDsHdlq7n3zZ4RBGOl9zgPU0HIg50S6PLMf_fqBA8egahvRr8A5AwXz-PtY_GlJSuRtSU1fMmP3Bm4DEOb5SIbEtklm5JJTg7GCKVY/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Tista Roy</td>
+                <td>20230020451</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSdl-8MHHMYdqPEJ5DgLzPWWmQKzaGO5n6szMtYqSzNnPQXno8FuuLybkJKT7oTuhw1WqE_Cf3B04pVUOaFbGfe0SF8nsIj0CRm7x-gYHyS9j9ihSYrsanPO92sLlHZiyqWSLolp05fCB1o9dm9jSG0Lc7Q3AKZdwaZt57RLFdrDNJshiwTX7jUuLBOJM/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Priyangshu Paul</td>
+                <td>20230014368</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuVfTu2qq2JsuHuiWOqCuqO1ZbourSGwAILQlHmXVwg5O93JO4DuABvJSol3oZaav7Deth6QeM879ImE4bPvZ42CqTVnS6smTHMYK1bq77zaN5KSTSv8NfQQ-ZLMH-qroElxsOqqaFJmlyOD0UmcuSfYZ4_-rqigl53VSFO52q_0biivE6RQ3o2LRJJV8/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Sagorika Das</td>
+                <td>20230006227</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-gP_RgazvaVGF4ULzKNGLpLOSgyQtWTEsp8-aF4zJZDD4HTy72KMTVIs4I9k0xFwHe2CIFgDWhdUDvcD2pMzCEPwPILL-Mi3ZNmPgD-lbxr0RKg5y5NwOgve_Fw3FbcSFZuv7sMZ_c1-cn8owEhQ_2fgm8arsjdx_ZFzBKKG28AD1ryJVvwAxSI3F440/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Ankita Paul</td>
+                <td>20230021975</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVs8RNrKUdWGWCIDy91xrvmkj6K39cSjIADe13c3GPNeHelGWs2qR0CcrlQFcErXHbgu1sl1FJcdVLlvkAPHICDZyPLkS2hQpNqHiP94vzAkw_2BV_wwtlRaXTpy8KEO-CndWt2tcDt78Lxv5N-e-KIc4R3B00G1bpnJ6Tr2xCwJrdg57_rWpTZ3hLwSg/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Pritom Kumar Das</td>
+                <td>20230020554</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6qClO33JZw75CqK89hGnGpxnb6t8CK_ZPAVU3srgdeC4uTUsDDMnMfVQxHvcK0Z6faNd96LhyrJXa3IKkNA3RdB1-U3k7t2eCJFK8xyG02J6IvyhTW21laX4aLpwEr9UoKbvaF2Ec1CD5LZAtX-mzwCKcGD6Ojl0mUZNLQr2z0VOZ5MlkSzd_bMKhvGI/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Baishali Chhetri</td>
+                <td>20230016881</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi64T2O0oFdBaDc2MXP61WEpZH4rRGRvEDdQ2D8Dwv6N8LhYrVQC88ynrrGwgBoQ63R39sUz42s49DfqLBmogC5bcEIBSEnQWBpBhHqWmCRalNwvcoobled5N4s1azBw4eLOtWuugodhZB5chC4CN9nxwch2c6yRpv0O1yf0FmlVRvjeLFMHd7fG0lc7oY/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Mimi Das</td>
+                <td>20230014421</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgCfBfK8yq_A3LC8QoIwmxR-IMPpHQqsETdjsA1yRJwI7GHkCX2X6QzYxsnaWo5YiggI1ArNYdzHCPzw0kNdzgkUC7-gb1itqMuyAR9Xi_V9l9c0bbUUJ7lK0zYmVPeFb8mm2o2gpkmhwY7UVC5Qm8Pq0dc-8ETmjArNhR80JEQ0bMh9sQVpuOwfMvHw0/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Kiron Paul</td>
+                <td>20230020352</td>
+                <td>
+                    <a href="shttps://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiilDR2hGVnri4iHbOUIUgMreemBAutyf1JenjKLIcWv8iMG53gb6MxRzUrgw6ZfWsMyIwREn_dvfB_7366DoLlWOw3GEBxww3VFmUs6GeO6fKJx8ASjJYJLIJBrev98dHFxHa5ptgvMvGr6QsUXAiWkAuvKUko6geDYZpKcK07UTlxCzdNsIpt6Hzhh8s/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Nikeeta Das</td>
+                <td>20220009733</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNVZrfucy3ZSPqRm9F8cSBwdnxsJJLxI4LzXW73UZ3T6qhdAKDX6auE_YhdUIIgEq82GRSg1X1Qhfsfoc_SEdlxCkSR-_KZVDsDqq0Wv4al_WvK1CIIXRht602aAIYhosTx7BNEDSztKzH6UHBAd-E59QbvdK1LydKwBGlcmRcLtlYeBMMaV_gzVviMrI/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Shiva Deb</td>
+                <td>20230021161</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrp6-7RcuOSR3P7vzcg0Sx5nJ9Ug6HCtBcO9cplee0xafI6Dy8_8B-BDJOIx1iJtd54jVGFvr3sSWnbuMJjfk52ee-_LFRrclrUBUn92LiFh0D0M7VvCa8Ib-IqjRIUf-ghER4MdF90qjndfVmz4Vp7To1_8qa-RLpFtcctHYk0AMGdii-aZbFAqun6YM/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>SUSANT KUMAR SINGH</td>
+                <td>20230014544</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9O7MZWHUobRNhcKf0Yv3CSeY-wqFv5dRAXoDsaEQWQSTgiHiwbZaC3gPR-yDjN7qLM5CvF489Rk9T52YR4xTIR8fPVO5j83_G8MKL2XuHINrY4Q-jU7dFi5mfHnxQDoOxyqp61xry2DkMTLgusBXJOm7dsNuRWrjJ7900I7bPtLca7dwee6PSy6Ho4ns/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Surojit Debnath</td>
+                <td>20230018494</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilSNf-puEwNDtpEYJzuq-NwCHw6MJtC90Su-YBalVCYuUxwzvWpZCJpmX3cFb121-Uj6l_LVRdHtg3uFrePMh7jvJrlPscEiIE9-xOfqTyLPMEgqW_LrP5dtOKJyAKvP5zScn5ZEpDWg6fX7UeP7ym7jCy_JJLN_0voxe2MlHNEEPfuh4jwFvEV8uIHIs/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Priyanksha Nath</td>
+                <td>20230002112</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgp3K7W-eEhXljdRuTZ9f2Gag-N-Injt7LoXl24kCZgk2xZP-1KdSBuO7ZYASGDQ8uG88KDuIvoJEEdybb2m7tG_zYQUKHMSUJ3mPax8KHctusJfACcAHDnb_cRdcemDIymLTF65zJSG27ySPnfLiR0Mh2ArmxYhmZpcksMabsJywGI8j054R_-k76O0TA/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Tanisa Rudra</td>
+                <td>20230002579</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBV7mXitaWUFDqpausOvbqH5m0WU1BZDuPzwAmTJ2SNtmu5Wkgmc4EvJKqBCW4Bbp6ozP3Cf49lidAyQAsBYBaClaDI3AYLVvFOflIczEDpZBZIUpwxtKeX_HelAw0T9hlEuOUZAhcTgaxryAknz-e9teFk8j7vg73kPYY-6wUppqDGiHvNmH8rHLc810/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Doniwat Patwat</td>
+                <td>20230010237</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiowZvKu7qqRpbGZEJQXygFbjvYUhbIWte_Ze7Dx6CarQnsXhDWkllYtVJMUBx4df-uWtvLD-sIbI-AvUINqokXBb5tj4cA-7J9TfaX97fBIB8wnQRKlj9yb5RECXZdl_15wTvpfMXiiwKTSvzNeNb7ruWdgOPh3dHGxAB1GZkQ2PYh0EKa-bNzxDBkf-8/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Aman Paul</td>
+                <td>20230002659</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX0FSY42rDuweHRwNZcDqhTJEpu7-8mp0iyBcauh-rh0uATDpSe3KnIhkAKixhARvfw5Kv4dIZRIa7MDvPlHzj3yGonbcdpvBEtSb9OmFK5HxVg6gYQ9rOb9RuCLOWtXQyk6xlUr8kkgfsDmpo129Dfv-MYyvp8i9IskeWJJwx2OO3H_c6oVP4xhYfcog/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>SUSMITA PAUL</td>
+                <td>20230006568</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg81Y12jmk4swZ44Ovzp6tMadUvrkpHjvsxSu_M8CiHTVZfNhwWgF1tu5M5rUSouzWg03uX3Lda0H3Y5zR8DmIJeyrQYcKuxJwCKwS2leBNnRh3moJK30FTsDQVh5WXuDFFJpr8PJRgv5yGDxCmQRRWxJpj0aLT7lIIfcKNU_CWyKCybJuf97ds39e4Tn0/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Dwijattoma Ghosh</td>
+                <td>20230002450</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ4PqKgCM8d0as_OTyIsD80xRrMJMjWLukHWME7qbBnESLKCAsEi4xIL9X4In3xLSUSrOd4PPkSnkhEQPld2ryDGaB3ZUgwKYhbvEJWdrImU0eMjJZHuny6bxB1UyYB2L_QN8l5lADegDm1oFhecUHEuH9k6mY9mStVfBgxgAUw7574rdljlg6qrxC1k8/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Kolpita Hore</td>
+                <td>20230002160</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaJoJkyh7qoeuApPtvvFMp8ld-3JQ7jEUo0oRmJomN68ToiinZe_g8xdG0hpHOVyjS2itxujXMh6U-t80quPOQtiPuwj14_E3cJLBS0Tq4m_EfaolmqaquwzBaMMIIfyCt2lD1Yi1rr2NklZ8-UG8r5XXkT9f4nzWvr3bmeyDXceScWWMb494UJetYwB8/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Rahul Das</td>
+                <td>20230003884</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJBk0CDM-ipIzWCht_SpHJ-_xnl7eQGzu9rH2DexLZd85vCvs9NxhpO0xeLirB9rbj7bh6oQp_Tb8I7pZcVJt1MVW9UVZo4R9kGJ2JJFVntlUcrA-QCo871G5hlBOQEIFlWR_JZyA-I9xexItooRiJYnFCKCeAA8VAdAOVwFcGR-SI4H8KZdky-Uaw77Q/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>K. Symonds Singha</td>
+                <td>20230021530</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1Bwv_nUT4RnJ3NC6Nc2d3hKpqm9dW-vFEyaOXKhaXtTK8gm78C747Yebw2EsigJnUjtOOzY9vwEItA01eX6Y74gqAJLqpyMKATySuFJPzdVsp4n-nvj6gnT6MgDb6VngC7UTe43E8T5bWbMCgCSyd-5hYjzBxQdN7T1UmWqBjn8broQgcHFBXqgsYBV4/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Bipratanu Nandi</td>
+                <td>20230016729</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOPYDA-Agg8H0VhMDVKRCTZzad2jaG3pfjer80q7aVwtZB3G9xUucQSlWfgX6vrUFeANpIRQxBhOOYMN_x6ozU6J7ZCnvONF5Q5jTZP8XdmFiBJ9aGK1uMxsIpTuf5Fqbuv5d3DzfwBPyru05FiSNhC7QR6EyfVrfsdd6MVXMg4QqYA8wXp3S9DnOuLts/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Prashan Ghosh</td>
+                <td>20230017086</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmKM_oPuC3H1tbLQJpJoi5gRXZphfOan2BTOOR16wnVmObKQi-7VXegKbF182DScdLN5JTqdenlDCYjq5UR-9Mqdn7FWtOPmy3euvg0pG5DWzXacH4eCzXNhU_whHJoA2S4KnAc3St8eu2XCmQZ1rTXPOz9YylA2xgFm3Sojyg9APuYslwCON2RrKIMMY/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Sagor Roy</td>
+                <td>20230010174</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlWYeCmIcHTG59geTs2gumn84HaIAWckqgkkXfcMztqu8X1Vmr76c3uNMt6ApgU5llE4w61-tp-VqoL0Zs_y9pvs_midqSKk-ue_mn5Bie01gsCrEIf439yzy-yPscVo4O85yy-QWk9cAULAUf0KX1feOyKXfCKG7qUlhR35zwjZ3COH_6NLpJPH80jNo/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Ishita Sharma Laskar</td>
+                <td>20230016260</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEico3x54rXY8VfjB7kIG9ahpgCmLVi3c69baYEULYTcvGs69zLSPgp81JuzYFzreMcifesJr7CO1oVDB5ovhiSrvkn4ab_xtCMebDS8Gn8tuMvuIiXmSCcklK6Y7GqrpHcTVyKlmo7J5-UBUW-tRtwjad0wumTN8uTQJPdzVmjbaGthbRzEYOSst_1chGk/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Rohan Hussain Mazumdar</td>
+                <td>20230012485</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLqfz6Y6_Y18MnKsF91QAVGzZAYgPfznYRktEdEFYMqu5l39_n69VS1unFdkbESFjrc2BvDCoBYK1DuQLkyfkbWM3O-iEEMihcy1XeIc3b4NDX4rlTsPh_uEe9c0hoVABm_V0TfFsoXxKTQdXXzt_Oi-mw28ni6ywPrMYHT00PMxCf9uG6aehfYw3tJRA/s1600/marksheet.jpeg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Shilpa Sinha</td>
+                <td>20230020620</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh72Ua6gFX47ISGOSbpcbiQAzFmL6ifUjcQmhaTmZtLrFoy1_U_kdTMjapuqMuNVGTEZshQ0PnQLwGx4hUtB1vzKfKXYgeNnsUBh_Ywz1GPpgVk4gu-CMO5FPAirluD_9spV1bZAh3j6fstN3IkSK6NwlEqiqHO4JMFSZGDbX1d8pNzg8rca51BOOSYUSc/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Manish Paul</td>
+                <td>20230017657</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjngmGVvFpno0Bq59fQ2LLPkJL4NR5JtwObChmUPtr1oS6t1lVXBoMRsABg8F6FgKfQXvPzACWoDoiv2G_zPIpC32iF_S8YKROAGv7IIR-QGQ8Zq7m1sjDZThyphenhyphen47J_8qEvT2nyctYLagvcUAKlTPe6F3cCpESJj08AGEkyGIWLFP4QOauNiVkTN15KRBEg/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Sweety Roy</td>
+                <td>20230021445</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDr1HvgwxeJdcYx8WKsPoJUJfidLikmBfaTBuQrVZq_vhUFNJXzshyYLTc6fU1dzJYdD-F_ryiJ-DR9Qziy70Z0v3NwN0DMUA33HjWssvsyQwPPPRQI2viuJqO5h3m0U5EGGn-84wjNsbNCsHa0L0fLeTBs326yZL1phrS5hwHa4QZ8HBJA5ArrSHzjys/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Hospi Syrti</td>
+                <td>20230008262</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdUiS8yzQABuDpoamCCTQe_uh4HreoQsSuTewkcVmMPolQSYt3YIw9JN5CfX5dQOqOzYpoIenRnKI2H6JBjTTQT08qqkAXXVRFpsrcHK-gMMWeiYAUawKTT4_t5K9ZJYXeQ9pk1e6iYAaDdgG1Gpcdjn3-mdFzQ0kHHAhzqxZxl6BTJ49zLcx07MNCJhg/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Shoaib Rasul Barbhuiya</td>
+                <td>20230018453</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSCjeSL9jGCfghmP8PTdOCU4oUjxElF6JRDVAg83xM_MbATS3ijUsRhE_FK0YKhp6XK6nS1G0WdgSQH1Qe3y0LQ7rI8630KnPcZLwQD9b1z5XMncyLnhU6hPnUyRLVEaefMaRr2Njkz-PngXEApjOMuXGuGoOS1GIHoNFMqy3RLMAmJg7nEFpkFN_oJck/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Anisa Paul</td>
+                <td>20230016625</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_kX0YptqzdPp7R0cY_RmwAnw2srSUE273l2oJ1qkfre_nnmy-ml-Kqctgn3D9Y9jNwE6KEduhiV86Ps4FgVGfbGeB010pZ_q8IzL7Q2pNsu4lNZaE9s8ja_BXaBSOlg8BEL9yRVTkOd0MVRV5Un5TmaiuWp67QAgZ9sDVHiwjwlEIY2l3WA-ANQQLkxQ/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Rituporna Deb</td>
+                <td>20230014643</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-aBX1hyOST4Aj5ujsQvw6tQsbfV-N8lB9rkb9jxZwZmCkRT1LH_laeGBN4c1FQnJv8S39W1n6IEtbDsSCAu7f3E8QZ9zcn8YE36-5zVmBPfoG5TuLAe02D_xmzMgT1L2K_7hM3rIvkp_uo3mNKN8uhhyphenhyphenZ6qJzXXn74Sqtj6irqseukxUT9MVXmCrX63w/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Punam Das</td>
+                <td>20230018630</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-l0xq2cq_qe5O8FVA0cY8iQj-641YTxm775E0tuaQdNWIb25q86OoQ7OqQZL1MiVmdiDWNmmLKa7bEuMLKQZQIDiQjZMmolXpsSXcfl6ZqyhJn8otWiZjz_WGDSNCfw-ScJsRaBvj_HqAhUc3-jKcAFCYfakxFZpIP-tjXPi_RpNrJgv4Bl8bGQ3Vbc0/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Ashish Nath</td>
+                <td>20230018487</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcQaXy9F32lrmbJXCErQJVdWNouE1_Kf7X35Bab0sHJZlCBKXJPYWMg9vafn5Rb9MaaB-6kzhTmesqzLFdAttBxAqGJkHuj4VHCubD56HKJxJdxuNZXAcljviwa1QLmzjkprBS9yeiZYxuLiRYac-RXjxLYoeP-5DjaWi0vS6HsDczmaIV1AWCKK1txWk/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Sudipa Das</td>
+                <td>20230018239</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTe5sJVUCiwU0Q15Dt8WWmqRW2vlGIkSF-r_C8DeuqqaD397W7lbSAN4juosgU74Fpba5pHa9VW_DaU7wb4n-I9QNz0aoLJ2B_uC_GUuhnvHttAZjOUdvfNztm1C9t35Qz0nf4cnUYTnDV5BHPO_TLdiXvBImO_vI8TFBT-5y0A6EA3LJNLO_qtPfv53o/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Prithwiraj Misra</td>
+                <td>20230006593</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimQBIpayiy0n2_SDAJ9Nj7VOws4JmkLv3ICL1sCc_zSQZ7v3P3_sOcrWyuVdf_YSL_i5CDNqVNkWYZZSESkLd3_gGWXmkKHA-9Z9aQQX7EaanAOCZ4AorPY8ophEfHD8jvUqTwShiPiC04l7m6EyV-CEzatqoniHihNNvxxB5bWjjcXZ0w3GfmR_hVvRs/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Suhani Singh</td>
+                <td>20230012432</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjG_xt_d70Mr2tagodPc8xNojnKyFyK8CGzqaqFkXZB9oQ6z-F2XWo3yMrjjl9oJIiM5AG_fqGr1IxLMTLLrPbT93G0rlw_lcYzf9UncqYTpeIRDKwlCWHavW0mFjnmr6a9uXN1pqQx1eVZi-INtQ1qMldyiwl5Yi5BsyNCAs_B4XSaBZKC-mU4dlKkXQ/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Partiv Paul</td>
+                <td>20230008688</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAQZNJ6KvVdaw3I7ggVvPqiksG8jR893bjhU67krhfoCB2jTHpA20JwDat0oqouetf37hJefrIcyBRf9s-VEJthjLpsuaj9R-rNFN8Jvrvx-hhDNRpaCvT9zfOTM16AZxEUTDBnL6CdHv9_hY78-kb2kMOY11Hkb8sl0cs1Dha-uSws_n3-8OPDyEngvM/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Mondeep Das</td>
+                <td>20230018587</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCc1seH4WhaCd4EOkzW56istMECBvzKepO3GJ-StmtZWjG8OGezUrKYRawq7QIMuLNa26B2nKgG3YUKANz093-dGMslOoyzJwJOx4kRJI97uMdSz23M4-XgvZR-3Pxl5jRUzY19J7rIwHftNv5kXdvjRjXpP21adBHc1EwOe3gSp-Yz7gPPC1NJ9Foo70/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Goldsmith singha</td>
+                <td>20230016201</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDHiDhWmFrCkvv0_aHpDgmDBamiTdnJMjWTBmx7qEhGA9vKYQnObgSEwiqbuPyQk8mTcY1QtI2G7aE6CyfP1CvBANI8-Fh8uleZ9n6kYAcv6u6K_mq83DtcJF5MQgVVUSIo05nlKh8Sv-oJql7KPDO6pet1zyg6B7ApXlWM9coq_P5xhGqvy8e631PB0o/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Nikita paul</td>
+                <td>20230018428</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdFlc03_X2TzMoc5MXUdIvVOUvET8ITLuWRcgn3TXNPfyAVJMXJ6PEdz5Btj1nzbnGIn1ozX5Ep4kl6pB8BdyFUDzO9vvN0UAMZ6rVdfGnLESi2T18aj1TA00UCps8sbqMwAhGsJPTU6Uc62r4jlcUwzqfoM7J5wAjd2nZ0OKBFjdyxFeCmzJn1BpGQwQ/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>PRITAM PAUL</td>
+                <td>20230008511</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu3SB4Ap2M6PVqgJtaDWvC9hl4k339R6rR0rdGfBDeOXFXC4ZB-sbvErmjJGly2T6rbgd4lbXvmtlrsjL-EeFmMN-EeSa89cAmIldE-JO_O9RS8KQ-pAipEWeCUl0lFnAzJ09GXDR5CNowYL16W_ISzJw4GOU330ZEdMCyLXv9y21mOjm-KKtSnTeSyQk/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Soumyaraj Paul</td>
+                <td>20230003480</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDr-4c4obH4n04tkuRJdl2A2EdzIUZxha4ItMNL1VDUT63pxzYemMvn11gsaSuDTal91uoKGkAm5uoAPQuSwsS5bGf2c5Ml4VZHK0i3_BOc5jPbgfJyxLJrMtxpte6O3sqeN0HgeUrcsolI4cog-GBXwkvak_9ujjOWkzO6zipNjRrcnZr8A1esyWFl5U/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>AMRITA CHAKRABORTY</td>
+                <td>20230002376</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgohIsrPczbmLE-19ITjSE_yLy7yCSDBz2Qz1Ib_JKdrA-D6k8oH_plIqPhvyPE641GGSzKnEMRT9Sdr6mwcb9kgYvb-L9fmTLFjydmNBc0Fb9ilqqo65msFojcge6z0s9l_Nze6zUJfBCoPgKwXKqnQpcKBXUe4k3rMJcSWc4sDYoZhMNB0u5Fx8jTAo/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Mousumi Roy</td>
+                <td>20230017413</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLFSpmAxaKuPxau-gV5oRKEZ3aGZ5PxRFSfMJlHOF8ukW080tkWRqDiCOKe-BAx5qs4qPB3YkCA1q3zB8nKHv2wlzTIHSFsdA4k5vKxLue-_Dj41HyqIxvq0IBuaJHHVZNtoKNYpJD2fIx9GKv7VkmaSIlfQbkiDIonG5SMziw8ODYCM1aHTlYUhcuPJ0/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Jewal kirtonia</td>
+                <td>20230017356</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrBk3Ga7hgJ7Sng82RLHjqeeX7mJsV-yi__JEW9K7Lu3KMbDw2lp5e5B7W6bQ1pO9Jg-nvBuErTds55Mx0FVXUFx8p3BWb9b8zMRfE8Lx06CYQhPTmpha6cO1pGWDPnPvPE5hWh0rgewgtabip8jn18uaTcRg4jv_PAYA1AJV5MUVKWCkyNKMSiDr_4vM/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Pranav Das</td>
+                <td>20230020036</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiS-eFsIZ2KP8iepciZRxlqRL6D-DqyFkX_U_5ENjn6PsY6-890u6eKa6J0t-g1hQkOYfuJ6UBRF9H34SanLtENm0VcpGme427HeKZhgA8kvqPZFc-svr5xnhJFhT4Os15ZCEsH_4Bx55WRKeV-Yjxz1U813SgilgR8pPPidTmXpsqe8aGFLWMODF0d7Ak/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Parthajit Sutradhar</td>
+                <td>20230008604</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-f4O2Yw6m41XjmjUydvaUICu4Ipn0ACx1ZvKUcQkYo-4zssVVVMRECimc3ok4yUbBSHEaMjrA6ernNMsxKDtpWhFFqbkDcUkth9RsN-2mLSTt6jiU0-Or193Vwa83qNRgf8-ZNFSH4Jvrx5HSZDZ9IDoYd0t3JbZvxIgrx8NQ_U3zn5Z8gLlGMDv9pIk/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Baishali Dey</td>
+                <td>20230021330</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQRejfyEJl5i9ke98PAEO_m0NtV4Bnh8P2PUWfOW3FOYQh4dSnT-oBa4pIun0YMv4kfctQioZKovHmsb0H97h-OcjvHwhIMGUi3lY9ce_pCdAyhcgqyLH8iZS5w5rXDrtBjnHvtzbdlUu1IkM1UsqSpIGrhawQjPvJ10q-POWeU9HwwU1hsvmSSi_X0EM/s1600/marksheet.png" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Alammyan Hritobroto</td>
+                <td>20230006508</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEZ3uhI7_8z-zf-DIaZu7_pW5Vp6OOzNb6U2qIctC20hxBwuRUmCwUAbPbFKGzZNphyphenhyphen0K6NjGnxnaLHVh89S-pajYGqHrVS_l5QT5jr6AR-sNmKYfFQ1KruF2tpNnyuk4PSfT2wbtdtadiNicGG7mWV2U7-RY8XcKfJuknT8ziCSL3kyiaSkigo2nO3DU/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>Goutomi Das</td>
+                <td>20230002660</td>
+                <td>
+                    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtNoKK8UoVmDlaJ15X0dX5EMm39z3YIoZbvXLlkPB7RNeJvwQ8IwavgyBQlOsb_gBc4rCrxIa07jHOvU3Q2ArfnDeUbCW_XkZss1o8iMoEAUrha_ahIUBP3dm9cnncFYbFLD5RfZBiuUICUsmesVj5w-h5tIpJfVVlOOQjhZO6U6jKsfMt2vC_Rkt7DHw/s1600/marksheet.jpg" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>
+
+            <!-- <tr>
+                <td></td>
+                <td>Priya</td>
+                <td>AU2025002</td>
+                <td>
+                    <a href="sample" target="_blank" class="view-btn">
+                        <i class="fas fa-eye"></i>
+                    </a>
+                </td>
+            </tr>-->
+
+        </tbody>
+    </table>
+</div>
+
+<script>
+    const rows = document.querySelectorAll("#recordsTable tbody tr");
+
+    rows.forEach((row, index) => {
+        row.cells[0].textContent = index + 1;
+    });
+</script>
+
+</body>
+</html>
